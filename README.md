@@ -1,0 +1,2 @@
+# cardinal
+obsidian theme
